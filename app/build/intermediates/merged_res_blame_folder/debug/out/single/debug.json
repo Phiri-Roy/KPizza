@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/drawable_logo.png.flat",
+        "source": "com.example.kpizza.app-main-52:/drawable/logo.png"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/drawable_hawaiian.png.flat",
+        "source": "com.example.kpizza.app-main-52:/drawable/hawaiian.png"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.kpizza.app-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.kpizza.app-main-52:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/drawable_meat_lovers.png.flat",
+        "source": "com.example.kpizza.app-main-52:/drawable/meat_lovers.png"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/drawable_margherita.png.flat",
+        "source": "com.example.kpizza.app-main-52:/drawable/margherita.png"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/xml_backup_rules.xml.flat",
+        "source": "com.example.kpizza.app-main-52:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/drawable_vegetarian.png.flat",
+        "source": "com.example.kpizza.app-main-52:/drawable/vegetarian.png"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/drawable_pepperoni.png.flat",
+        "source": "com.example.kpizza.app-main-52:/drawable/pepperoni.png"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/mipmap-hdpi_ic_launcher_foreground.xml.flat",
+        "source": "com.example.kpizza.app-main-52:/mipmap-hdpi/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.kpizza.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.kpizza.app-merged_res-50:/drawable_bbq_chicken.png.flat",
+        "source": "com.example.kpizza.app-main-52:/drawable/bbq_chicken.png"
+    }
+]
